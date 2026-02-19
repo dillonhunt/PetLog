@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetLog - Support & Help</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        h2 {
+            color: #764ba2;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        h3 {
+            color: #667eea;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .feature-box {
+            background: #f8f9ff;
+            border-left: 4px solid #667eea;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .tip-box {
+            background: #fff9e6;
+            border-left: 4px solid #ffa500;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .tip-box h3 {
+            color: #ffa500;
+            margin-top: 0;
+        }
+
+        .contact-box {
+            background: #e8f5e9;
+            border: 2px solid #4caf50;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: #4caf50;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .email-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+
+        .email-link:hover {
+            background: #764ba2;
+        }
+
+        .faq-item {
+            margin-bottom: 25px;
+        }
+
+        .faq-item h3 {
+            color: #764ba2;
+        }
+
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #e91e63;
+        }
+
+        .version-info {
+            text-align: center;
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐾 PetLog Support</h1>
+        <p class="subtitle">Get help with tracking your pet's health and care</p>
+
+        <h2>Getting Started</h2>
+        <p>PetLog is the easiest way to track your pet's health, medications, feeding schedules, and more. Here's how to get started:</p>
+
+        <h3>Adding Your First Pet</h3>
+        <ol>
+            <li>Tap the <strong>+ Add Pet</strong> button on the home screen</li>
+            <li>Add a photo, name, and basic details about your pet</li>
+            <li>Choose an accent color to personalize their profile</li>
+            <li>Tap <strong>Add [Pet Name]</strong> to save</li>
+        </ol>
+
+        <div class="tip-box">
+            <h3>💡 Pro Tip</h3>
+            <p>Free users can add up to 2 pets. Upgrade to Pro for unlimited pets!</p>
+        </div>
+
+        <h2>Core Features</h2>
+
+        <h3>📅 Dashboard</h3>
+        <p>Your dashboard shows:</p>
+        <ul>
+            <li><strong>Up Next:</strong> Upcoming tasks for all your pets</li>
+            <li><strong>Today's Summary:</strong> What needs to be done today</li>
+            <li><strong>Recent Activity:</strong> Latest logged events</li>
+            <li><strong>Streak Banner:</strong> Track your consistency</li>
+        </ul>
+
+        <h3>🍽eeding Logs</h3>
+        <p>Track your pet's meals:</p>
+        <ol>
+            <li>Tap the <strong>+</strong> floating button</li>
+            <li>Select <strong>Feeding</strong></li>
+            <li>Choose the meal type (Breakfast, Lunch, Dinner, or Custom)</li>
+            <li>Add optional notes about food amount or type</li>
+        </ol>
+
+        <h3>💊 Medications</h3>
+        <p>Never miss a dose:</p>
+        <ol>
+            <li>Go to your pet's <strong>Health</strong> tab</li>
+            <li>Tap <strong>Manage</strong> in the Medications section</li>
+            <li>Add medication name, dosage, and frequency</li>
+            <li>Enable reminders to get notifications</li>
+            <li>Mark doses as "Given" or "Skipped" from the dashboard</li>
+        </ol>
+
+        <h3>💉 Vaccines</h3>
+        <p>Keep vaccination records organized:</p>
+        <ol>
+            <li>Go to your pet's <strong>Health</strong> tab</li>
+            <li>Tap <strong>View</strong> in the Vaccines section</li>
+            <li>Add vaccine records with dates and clinic info</li>
+            <li>Set expiration dates to track when boosters are due</li>
+        </ol>
+
+        <div class="feature-box">
+            <h3>🔒 Pro Feature: Vaccine Card PDF</h3>
+            <p>Export a professional vaccine card PDF to share with your vet, groomer, or boarding facility.</p>
+        </div>
+
+        <h3>🏥 Vet Visits</h3>
+        <p>Record vet appointments and health checkups:</p>
+        <ol>
+            <li>Tap the <strong>+</strong> button and select <strong>Vet Visit</strong></li>
+            <li>Enter the date, clinic name, and reason for visit</li>
+            <li>Add diagnosis, treatment, and cost information</li>
+            <li>Attach notes about follow-up care</li>
+        </ol>
+
+        <h3>⚖️ Weight Tracking</h3>
+        <p>Monitor your pet's weight trends over time:</p>
+        <ol>
+            <li>Tap the <strong>+</strong> button and select <strong>Weight</strong></li>
+            <li>Enter the current weight</li>
+            <li>View the weight chart in your pet's profile to track changes</li>
+        </ol>
+
+        <h3>🎯 Care Events</h3>
+        <p>Log other important care activities like:</p>
+        <ul>
+            <li>Grooming sessions</li>
+            <li>Nail trims</li>
+            <li>Baths</li>
+            <li>Exercise/walks</li>
+            <li>Teeth brushing</li>
+            <li>And more!</li>
+        </ul>
+
+        <h2>Pro Features</h2>
+        <p>Upgrade to PetLog Pro to unlock premium features:</p>
+
+        <div class="feature-box">
+            <h3>🐾 Unlimited Pets</h3>
+            <p>Add your whole crew - no limits!</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>📊 Full History</h3>
+            <p>Access all your records without the 90-day limit. Track trends across months and years.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>📱 Widgets</h3>
+            <p>See what's next without opening the app. Add home screen and lock screen widgets.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>📄 Health Reports</h3>
+            <p>Export comprehensive PDF reports of your pet's complete health history to share with your vet.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>📊 CSV Export</h3>
+            <p>Export all your data to CSV format for backup or analysis in spreadsheet apps.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>💉 Vaccine Card</h3>
+            <p>Generate a professional, shareable PDF vaccine card with official formatting.</p>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <h3>How do I restore my Pro purchase?</h3>
+            <p>If you purchased Pro on this device or another device with the same Apple ID:</p>
+            <ol>
+                <li>Go to <strong>Settings</strong> tab</li>
+                <li>Tap <strong>See PetLog Pro</strong></li>
+                <li>Tap <strong>Restore Purchases</strong> at the bottom</li>
+            </ol>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I share my pet's data with family members?</h3>
+            <p>Yes! PetLog supports CloudKit sharing (coming soon in future updates). For now, you can export PDF reports to share with family or your vet.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I edit my pet's information?</h3>
+            <p>Open your pet's profile, tap the <strong>•••</strong> menu button in the top right, and select <strong>Edit Pet</strong>.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I change the reminder times for medications?</h3>
+            <p>Yes! Edit the medication schedule and adjust the frequency and time settings. The app will automatically reschedule notifications.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I delete a log entry?</h3>
+            <p>Currently, you can view your history in the Calendar tab and tap on individual entries to see details. Deletion features will be added in a future update.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Is my data backed up?</h3>
+            <p>Your data is stored locally on your device using SwiftData. To back up your data:</p>
+            <ul>
+                <li>Enable iCloud backup for your device (Settings → [Your Name] → iCloud → iCloud Backup)</li>
+                <li>Export your data regularly using the Pro export features</li>
+            </ul>
+        </div>
+
+        <div class="faq-item">
+            <h3>Why am I not receiving notifications?</h3>
+            <p>Check the following:</p>
+            <ol>
+                <li>Go to iPhone Settings → Notifications → PetLog</li>
+                <li>Make sure "Allow Notifications" is enabled</li>
+                <li>Check that notification settings are enabled in PetLog Settings</li>
+                <li>Verify that Do Not Disturb or Focus modes aren't blocking notifications</li>
+            </ol>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I use PetLog offline?</h3>
+            <p>Yes! PetLog works completely offline. All your data is stored locally on your device.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I cancel my subscription?</h3>
+            <p>Subscriptions are managed through your Apple ID:</p>
+            <ol>
+                <li>Open iPhone Settings → [Your Name] → Subscriptions</li>
+                <li>Find PetLog Pro</li>
+                <li>Tap "Cancel Subscription"</li>
+            </ol>
+            <p>You'll continue to have Pro access until the end of your billing period.</p>
+        </div>
+
+        <h2>Troubleshooting</h2>
+
+        <h3>App is running slowly</h3>
+        <ul>
+            <li>Close and reopen the app</li>
+            <li>Restart your iPhone</li>
+            <li>Check for app updates in the App Store</li>
+            <li>Ensure you have at least 100MB of free storage</li>
+        </ul>
+
+        <h3>Widgets not updating</h3>
+        <ul>
+            <li>Remove and re-add the widget</li>
+            <li>Open the app to trigger a refresh</li>
+            <li>Check that Background App Refresh is enabled for PetLog</li>
+        </ul>
+
+        <h3>Can't take photos</h3>
+        <ul>
+            <li>Go to iPhone Settings → PetLog</li>
+            <li>Make sure "Photos" access is set to "All Photos" or "Selected Photos"</li>
+        </ul>
+
+        <h2>Privacy & Security</h2>
+        <p>Your pet's data is private and secure:</p>
+        <ul>
+            <li>All data is stored locally on your device</li>
+            <li>We don't collect, sell, or share your personal information</li>
+            <li>Optional CloudKit sharing uses Apple's secure infrastructure</li>
+            <li>Read our full <a href="https://bit.ly/PetLogPrivacy" style="color: #667eea;">Privacy Policy</a></li>
+        </ul>
+
+        <h2>Contact Support</h2>
+        <div class="contact-box">
+            <h3>Need More Help?</h3>
+            <p>We're here to help! Contact us with any questions, feature requests, or bug reports.</p>
+            <a href="mailto:support@emberlabs.app" class="email-link">📧 Email Support</a>
+            <p style="margin-top: 15px; color: #666;">We typically respond within 24 hours</p>
+        </div>
+
+        <h2>Feature Requests</h2>
+        <p>Have an idea for PetLog? We'd love to hear it! Send your suggestions to <a href="mailto:support@emberlabs.app" style="color: #667eea;">support@emberlabs.app</a></p>
+
+        <h2>Report a Bug</h2>
+        <p>Found something not working correctly? Please email us with:</p>
+        <ul>
+            <li>A description of the issue</li>
+            <li>Steps to reproduce the problem</li>
+            <li>Screenshots (if applicable)</li>
+            <li>Your iPhone model and iOS version</li>
+        </ul>
+
+        <div class="version-info">
+            <p><strong>PetLog</strong> version 1.0</p>
+            <p>Made with ❤️ for pet parents everywhere</p>
+            <p><a href="https://bit.ly/PetLogPrivacy" style="color: #667eea;">Privacy Policy</a> | <a href="https://bit.ly/PetLogTerms" style="color: #667eea;">Terms of Service</a></p>
+        </div>
+    </div>
+</body>
+</html>
